@@ -10,4 +10,4 @@
 
 * See https://tecnocode.co.uk/2014/12/23/automatically-valgrinding-code-with-ax_valgrind_check/ for running a testsuite through valgrind.
 
-* See https://bitbucket.org/tbeu/downloads/downloads/ for the artifacts from Travis CI.
+* See https://bitbucket.org/tbeu/downloads/downloads/ for the build artifacts from GitHub Actions.
